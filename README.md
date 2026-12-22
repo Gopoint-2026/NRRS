@@ -13,7 +13,7 @@ A complete web application for registering and renewing NGOs under **Law No. 43/
 Once GitHub Pages is enabled for this repository the app is served at:
 
 ```
-https://citycafee.github.io/NRRS/
+https://gopoint-2026.github.io/NRRS/
 ```
 
 Enable it once under **Settings → Pages → Deploy from a branch → `main` → `/ (root)`**.
